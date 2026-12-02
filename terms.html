@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Términos de uso · ValleySave</title>
+  <meta name="description" content="Condiciones de uso de ValleySave: requisitos, responsabilidades, copias de seguridad, servicios de terceros, licencia y ley aplicable.">
+  <meta name="theme-color" content="#071A0D">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="canonical" href="https://valleysave.hirieo.com/terms.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ValleySave">
+  <meta property="og:title" content="Términos de uso · ValleySave">
+  <meta property="og:description" content="Condiciones de uso de ValleySave: requisitos, responsabilidades, copias de seguridad, servicios de terceros, licencia y ley aplicable.">
+  <meta property="og:url" content="https://valleysave.hirieo.com/terms.html">
+  <meta property="og:image" content="https://valleysave.hirieo.com/assets/icons/icon-512.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preload" href="assets/fonts/bodoni-moda-700-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fira-code-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body data-title-es="Términos de uso · ValleySave" data-title-en="Terms of use · ValleySave">
+  <!-- Fondo: valle estacional pintado en canvas + velo -->
+  <canvas id="valley" class="valley" aria-hidden="true"></canvas>
+  <div class="scrim scrim--legal" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
+        <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+        <span class="brand__name">ValleySave</span>
+      </a>
+
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="menu" aria-label="Menú">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-i18n-aria="menuLabel" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html#funciones" data-i18n="navFeatures">Funciones</a></li>
+          <li><a href="index.html#como-funciona" data-i18n="navHow">Cómo funciona</a></li>
+          <li><a href="index.html#descargas" data-i18n="navDownloads">Descargas</a></li>
+          <li><a href="index.html#privacidad" data-i18n="navPrivacy">Privacidad</a></li>
+          <li><a href="https://github.com/hirieo/valleysave-app" rel="noopener" data-i18n="navGithub">GitHub</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+        <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+        <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main class="legal">
+      <p class="legal__skip"><a class="inline-link" href="#en" lang="en">English version</a></p>
+    <article class="legal__doc" id="es" lang="es">
+      <h1>Términos de uso</h1>
+      <p class="legal__date">Última actualización: 2 de diciembre de 2026</p>
+      <p class="legal__intro">Estas condiciones regulan el uso de la app ValleySave. Al usarla, las aceptas.</p>
+      <nav class="ltoc" aria-label="Índice">
+        <p class="ltoc__t">Índice</p>
+        <ol>
+          <li><a href="#es-uso">Uso de la app</a></li>
+          <li><a href="#es-requisitos">Requisitos y compatibilidad</a></li>
+          <li><a href="#es-usuario">Responsabilidades del usuario</a></li>
+          <li><a href="#es-copias">Copias de seguridad</a></li>
+          <li><a href="#es-terceros">Servicios de terceros</a></li>
+          <li><a href="#es-pro">Compra Pro</a></li>
+          <li><a href="#es-licencia">Licencia y propiedad intelectual</a></li>
+          <li><a href="#es-independencia">Independencia de Stardew Valley</a></li>
+          <li><a href="#es-garantias">Garantías y responsabilidad</a></li>
+          <li><a href="#es-ley">Ley aplicable</a></li>
+          <li><a href="#es-cambios">Cambios</a></li>
+          <li><a href="#es-contacto">Contacto</a></li>
+          <li><a href="#es-fecha">Fecha</a></li>
+        </ol>
+      </nav>
+
+      <section class="lsec" id="es-uso" aria-labelledby="es-uso-t">
+        <h2 id="es-uso-t">1. Uso de la app</h2>
+        <p>ValleySave es una app gratuita que sincroniza partidas de Stardew Valley entre tus dispositivos usando tu propio Google Drive. La ofrece <strong>hirieo</strong>, desarrollador independiente.</p>
+      </section>
+
+      <section class="lsec" id="es-requisitos" aria-labelledby="es-requisitos-t">
+        <h2 id="es-requisitos-t">2. Requisitos y compatibilidad</h2>
+        <p>Necesitas una cuenta de Google y tu propia copia de Stardew Valley.</p><ul><li><strong>Windows:</strong> disponible (instalador .exe y .zip portátil).</li><li><strong>Linux:</strong> disponible (.deb y .tar.gz).</li><li><strong>Android:</strong> disponible como APK, desde Android 7.</li><li><strong>macOS:</strong> beta (.zip). Se compila, pero no se ha probado a fondo.</li><li><strong>Google Play:</strong> próximamente.</li><li><strong>iOS:</strong> en desarrollo.</li></ul><p>La pantalla de inicio de sesión de Google aún está en verificación. Mientras tanto solo pueden conectar las cuentas de Google añadidas a una lista. Para pedir acceso, escribe a <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> con la cuenta que vas a usar.</p><p>El cambio de anfitrión en cooperativo funciona solo en Windows y en Android con root o Shizuku, y está marcado como experimental.</p>
+      </section>
+
+      <section class="lsec" id="es-usuario" aria-labelledby="es-usuario-t">
+        <h2 id="es-usuario-t">3. Responsabilidades del usuario</h2>
+        <ul><li>Conserva tus propias copias de tus partidas.</li><li>No uses la app para infringir derechos de nadie.</li><li>Comparte solo granjas que sean tuyas o que tengas permiso para compartir.</li></ul>
+      </section>
+
+      <section class="lsec" id="es-copias" aria-labelledby="es-copias-t">
+        <h2 id="es-copias-t">4. Copias de seguridad</h2>
+        <p>Antes de reemplazar una partida, la app crea una copia automática. Conserva las 5 últimas automáticas de cada partida; las manuales no se borran solas. Puedes restaurarlas.</p><p>Aun así, tú sigues siendo responsable de conservar tus propias copias.</p>
+      </section>
+
+      <section class="lsec" id="es-terceros" aria-labelledby="es-terceros-t">
+        <h2 id="es-terceros-t">5. Servicios de terceros</h2>
+        <p>ValleySave usa Google Drive, Google Play, Google AdMob, GitHub y smapi.io. Su disponibilidad no depende de ValleySave, y se rigen por sus propias condiciones y políticas.</p>
+      </section>
+
+      <section class="lsec" id="es-pro" aria-labelledby="es-pro-t">
+        <h2 id="es-pro-t">6. Compra Pro</h2>
+        <p>Esto vale cuando se publique la versión de Google Play. Hoy la app es gratis y no tiene anuncios ni compras.</p><p>La versión gratuita mostrará anuncios de Google AdMob. Pro es un pago único en Google Play, sin suscripción, y quita los anuncios.</p><p>Los reembolsos se rigen por las políticas de Google Play y por los derechos de consumidor que te correspondan.</p>
+      </section>
+
+      <section class="lsec" id="es-licencia" aria-labelledby="es-licencia-t">
+        <h2 id="es-licencia-t">7. Licencia y propiedad intelectual</h2>
+        <p>El código de la app se distribuye bajo la licencia Polyform Noncommercial 1.0.0. El texto está en <a class="inline-link" href="https://github.com/hirieo/valleysave-app/blob/main/LICENSE" rel="noopener">el archivo LICENSE del repositorio</a>.</p><p>El nombre y el icono de ValleySave son de hirieo.</p><p>El código de esta web usa licencia MIT. Las fuentes Bodoni Moda y Fira Code usan la licencia OFL.</p>
+      </section>
+
+      <section class="lsec" id="es-independencia" aria-labelledby="es-independencia-t">
+        <h2 id="es-independencia-t">8. Independencia de Stardew Valley</h2>
+        <p>ValleySave es un proyecto independiente, sin relación con ConcernedApe ni con Stardew Valley. Stardew Valley es marca de su titular.</p>
+      </section>
+
+      <section class="lsec" id="es-garantias" aria-labelledby="es-garantias-t">
+        <h2 id="es-garantias-t">9. Garantías y responsabilidad</h2>
+        <p>ValleySave se ofrece gratis y tal cual, en la medida en que lo permita la ley. Nada de estos términos limita los derechos que te reconoce como consumidor la ley de tu país.</p>
+      </section>
+
+      <section class="lsec" id="es-ley" aria-labelledby="es-ley-t">
+        <h2 id="es-ley-t">10. Ley aplicable</h2>
+        <p>Se aplica la ley española, sin perjuicio de las normas imperativas del país de residencia del consumidor.</p>
+      </section>
+
+      <section class="lsec" id="es-cambios" aria-labelledby="es-cambios-t">
+        <h2 id="es-cambios-t">11. Cambios</h2>
+        <p>Si estos términos cambian, se publicará aquí la versión nueva y se actualizará la fecha.</p>
+      </section>
+
+      <section class="lsec" id="es-contacto" aria-labelledby="es-contacto-t">
+        <h2 id="es-contacto-t">12. Contacto</h2>
+        <p><a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a></p>
+      </section>
+
+      <section class="lsec" id="es-fecha" aria-labelledby="es-fecha-t">
+        <h2 id="es-fecha-t">13. Fecha</h2>
+        <p>2 de diciembre de 2026.</p>
+      </section>
+    </article>
+
+    <article class="legal__doc" id="en" lang="en">
+      <p class="legal__skip"><a class="inline-link" href="#es" lang="es">Versión en español</a></p>
+      <h1>Terms of use</h1>
+      <p class="legal__date">Last updated: December 2, 2026</p>
+      <p class="legal__intro">These terms govern the use of the ValleySave app. By using it, you accept them.</p>
+      <nav class="ltoc" aria-label="Contents">
+        <p class="ltoc__t">Contents</p>
+        <ol>
+          <li><a href="#en-uso">Use of the app</a></li>
+          <li><a href="#en-requisitos">Requirements and compatibility</a></li>
+          <li><a href="#en-usuario">User responsibilities</a></li>
+          <li><a href="#en-copias">Backups</a></li>
+          <li><a href="#en-terceros">Third-party services</a></li>
+          <li><a href="#en-pro">Pro purchase</a></li>
+          <li><a href="#en-licencia">License and intellectual property</a></li>
+          <li><a href="#en-independencia">Independence from Stardew Valley</a></li>
+          <li><a href="#en-garantias">Warranties and liability</a></li>
+          <li><a href="#en-ley">Governing law</a></li>
+          <li><a href="#en-cambios">Changes</a></li>
+          <li><a href="#en-contacto">Contact</a></li>
+          <li><a href="#en-fecha">Date</a></li>
+        </ol>
+      </nav>
+
+      <section class="lsec" id="en-uso" aria-labelledby="en-uso-t">
+        <h2 id="en-uso-t">1. Use of the app</h2>
+        <p>ValleySave is a free app that syncs Stardew Valley saves between your devices using your own Google Drive. It is offered by <strong>hirieo</strong>, an independent developer.</p>
+      </section>
+
+      <section class="lsec" id="en-requisitos" aria-labelledby="en-requisitos-t">
+        <h2 id="en-requisitos-t">2. Requirements and compatibility</h2>
+        <p>You need a Google account and your own copy of Stardew Valley.</p><ul><li><strong>Windows:</strong> available (.exe installer and portable .zip).</li><li><strong>Linux:</strong> available (.deb and .tar.gz).</li><li><strong>Android:</strong> available as an APK, from Android 7.</li><li><strong>macOS:</strong> beta (.zip). It builds, but it has not been tested thoroughly.</li><li><strong>Google Play:</strong> coming soon.</li><li><strong>iOS:</strong> in development.</li></ul><p>Google's sign-in screen for the app is still under verification. Meanwhile, only Google accounts added to a list can connect. To request access, write to <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> with the account you will use.</p><p>Host swapping in co-op works only on Windows and on Android with root or Shizuku, and is marked as experimental.</p>
+      </section>
+
+      <section class="lsec" id="en-usuario" aria-labelledby="en-usuario-t">
+        <h2 id="en-usuario-t">3. User responsibilities</h2>
+        <ul><li>Keep your own copies of your saves.</li><li>Do not use the app to infringe anyone's rights.</li><li>Share only farms that are yours or that you have permission to share.</li></ul>
+      </section>
+
+      <section class="lsec" id="en-copias" aria-labelledby="en-copias-t">
+        <h2 id="en-copias-t">4. Backups</h2>
+        <p>Before replacing a save, the app creates an automatic backup. It keeps the last 5 automatic ones for each save; manual ones are not deleted on their own. You can restore them.</p><p>Even so, you remain responsible for keeping your own copies.</p>
+      </section>
+
+      <section class="lsec" id="en-terceros" aria-labelledby="en-terceros-t">
+        <h2 id="en-terceros-t">5. Third-party services</h2>
+        <p>ValleySave uses Google Drive, Google Play, Google AdMob, GitHub and smapi.io. Their availability does not depend on ValleySave, and they are governed by their own terms and policies.</p>
+      </section>
+
+      <section class="lsec" id="en-pro" aria-labelledby="en-pro-t">
+        <h2 id="en-pro-t">6. Pro purchase</h2>
+        <p>This applies once the Google Play version is published. Today the app is free and has no ads or purchases.</p><p>The free version will show Google AdMob ads. Pro is a one-time payment on Google Play, with no subscription, and removes the ads.</p><p>Refunds are governed by Google Play policies and by the consumer rights that apply to you.</p>
+      </section>
+
+      <section class="lsec" id="en-licencia" aria-labelledby="en-licencia-t">
+        <h2 id="en-licencia-t">7. License and intellectual property</h2>
+        <p>The app's code is distributed under the Polyform Noncommercial 1.0.0 license. The text is in <a class="inline-link" href="https://github.com/hirieo/valleysave-app/blob/main/LICENSE" rel="noopener">the repository's LICENSE file</a>.</p><p>The ValleySave name and icon belong to hirieo.</p><p>This website's code uses the MIT license. The Bodoni Moda and Fira Code fonts use the OFL license.</p>
+      </section>
+
+      <section class="lsec" id="en-independencia" aria-labelledby="en-independencia-t">
+        <h2 id="en-independencia-t">8. Independence from Stardew Valley</h2>
+        <p>ValleySave is an independent project, with no relation to ConcernedApe or Stardew Valley. Stardew Valley is a trademark of its owner.</p>
+      </section>
+
+      <section class="lsec" id="en-garantias" aria-labelledby="en-garantias-t">
+        <h2 id="en-garantias-t">9. Warranties and liability</h2>
+        <p>ValleySave is offered free of charge and as is, to the extent the law allows. Nothing in these terms limits the rights that the law of your country gives you as a consumer.</p>
+      </section>
+
+      <section class="lsec" id="en-ley" aria-labelledby="en-ley-t">
+        <h2 id="en-ley-t">10. Governing law</h2>
+        <p>Spanish law applies, without prejudice to the mandatory rules of the consumer's country of residence.</p>
+      </section>
+
+      <section class="lsec" id="en-cambios" aria-labelledby="en-cambios-t">
+        <h2 id="en-cambios-t">11. Changes</h2>
+        <p>If these terms change, the new version will be published here and the date will be updated.</p>
+      </section>
+
+      <section class="lsec" id="en-contacto" aria-labelledby="en-contacto-t">
+        <h2 id="en-contacto-t">12. Contact</h2>
+        <p><a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a></p>
+      </section>
+
+      <section class="lsec" id="en-fecha" aria-labelledby="en-fecha-t">
+        <h2 id="en-fecha-t">13. Date</h2>
+        <p>December 2, 2026.</p>
+      </section>
+    </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__in">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
+            <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+            <span class="brand__name">ValleySave</span>
+          </a>
+          <p data-i18n="footTag">Sincroniza tus partidas de Stardew Valley con tu propio Google Drive.</p>
+        </div>
+
+        <ul class="site-footer__links">
+          <li><a href="https://github.com/hirieo/valleysave-app" rel="noopener" data-i18n="navGithub">GitHub</a></li>
+          <li><a href="privacy.html" data-i18n="footPrivacy">Política de privacidad</a></li>
+          <li><a href="terms.html" data-i18n="footTerms">Términos</a></li>
+          <li><a href="data-deletion.html" data-i18n="footDelete">Borrado de datos</a></li>
+          <li><a href="mailto:soporte@hirieo.com" data-i18n="footContact">Contacto</a></li>
+          <li><a href="https://ko-fi.com/hirieo" rel="noopener">Ko-fi</a></li>
+        </ul>
+
+        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+          <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+          <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <p class="site-footer__small" data-i18n="footIndep">ValleySave es un proyecto independiente, sin relación con ConcernedApe ni con Stardew Valley. Stardew Valley es marca de su titular.</p>
+        <p class="site-footer__small">© <span id="year">2026</span> hirieo · <span data-i18n="footLicense">Licencia de la app: Polyform Noncommercial 1.0.0</span></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Selector de estación: puntos -->
+  <div class="season-picker" id="season-picker" role="radiogroup" aria-label="Fondo estacional">
+    <span class="season-label" id="season-label" aria-live="polite"></span>
+  </div>
+
+  <script src="js/valley.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/season.js"></script>
+  <script src="js/legal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

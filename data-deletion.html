@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borrado de datos · ValleySave</title>
+  <meta name="description" content="Cómo borrar tus partidas y copias de Drive, revocar el acceso de Google y borrar los datos locales de ValleySave.">
+  <meta name="theme-color" content="#071A0D">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="canonical" href="https://valleysave.hirieo.com/data-deletion.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ValleySave">
+  <meta property="og:title" content="Borrado de datos · ValleySave">
+  <meta property="og:description" content="Cómo borrar tus partidas y copias de Drive, revocar el acceso de Google y borrar los datos locales de ValleySave.">
+  <meta property="og:url" content="https://valleysave.hirieo.com/data-deletion.html">
+  <meta property="og:image" content="https://valleysave.hirieo.com/assets/icons/icon-512.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preload" href="assets/fonts/bodoni-moda-700-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fira-code-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body data-title-es="Borrado de datos · ValleySave" data-title-en="Data deletion · ValleySave">
+  <!-- Fondo: valle estacional pintado en canvas + velo -->
+  <canvas id="valley" class="valley" aria-hidden="true"></canvas>
+  <div class="scrim scrim--legal" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
+        <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+        <span class="brand__name">ValleySave</span>
+      </a>
+
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="menu" aria-label="Menú">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-i18n-aria="menuLabel" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html#funciones" data-i18n="navFeatures">Funciones</a></li>
+          <li><a href="index.html#como-funciona" data-i18n="navHow">Cómo funciona</a></li>
+          <li><a href="index.html#descargas" data-i18n="navDownloads">Descargas</a></li>
+          <li><a href="index.html#privacidad" data-i18n="navPrivacy">Privacidad</a></li>
+          <li><a href="https://github.com/hirieo/valleysave-app" rel="noopener" data-i18n="navGithub">GitHub</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+        <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+        <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main class="legal">
+      <p class="legal__skip"><a class="inline-link" href="#en" lang="en">English version</a></p>
+    <article class="legal__doc" id="es" lang="es">
+      <h1>Borrado de datos</h1>
+      <p class="legal__date">Última actualización: 2 de diciembre de 2026</p>
+      <p class="legal__intro">ValleySave no tiene servidores ni cuentas propias, así que no hay datos tuyos que borrar en su lado. Todo está en tu Google Drive y en tu dispositivo. Estos son los pasos para quitarlo.</p>
+
+      <section class="lsec" id="es-pasos" aria-labelledby="es-pasos-t">
+        <h2 id="es-pasos-t">Pasos</h2>
+        <ol><li><strong>Borra tus partidas y copias de Drive.</strong> En tu Google Drive, borra la carpeta <code>ValleySave/</code> (partidas, copias de seguridad y mods SMAPI). Va a la papelera de Drive, que se vacía según las reglas de Google. Si quieres quitarla ya, vacía la papelera.</li><li><strong>Revoca el acceso de Google.</strong> Entra en <a class="inline-link" href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>, elige ValleySave y quita el acceso.</li><li><strong>Borra los datos locales.</strong> Desinstalar la app borra las preferencias y los tokens del dispositivo. Las copias locales de partidas y copias de seguridad están en la carpeta de la app y en la carpeta del juego; bórralas a mano si quieres.</li><li><strong>Ajustes de anuncios (versión de Google Play, cuando se publique).</strong> Puedes cambiar tu elección en Ajustes, en «Opciones de privacidad».</li><li><strong>Pide ayuda.</strong> Si algo no queda claro, escribe a <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a>.</li></ol>
+      </section>
+
+      <section class="lsec" id="es-nada" aria-labelledby="es-nada-t">
+        <h2 id="es-nada-t">Qué no hay que borrar</h2>
+        <p>ValleySave no guarda copias en ningún sitio propio. Por eso no hay nada que borrar «en ValleySave».</p><p>GitHub y smapi.io reciben algunas peticiones de la app (comprobar versiones). Cómo tratan esos datos está en su política; ver la <a class="inline-link" href="privacy.html">política de privacidad</a>.</p>
+      </section>
+    </article>
+
+    <article class="legal__doc" id="en" lang="en">
+      <p class="legal__skip"><a class="inline-link" href="#es" lang="es">Versión en español</a></p>
+      <h1>Data deletion</h1>
+      <p class="legal__date">Last updated: December 2, 2026</p>
+      <p class="legal__intro">ValleySave has no servers or accounts of its own, so there is no data of yours to delete on its side. Everything is in your Google Drive and on your device. These are the steps to remove it.</p>
+
+      <section class="lsec" id="en-pasos" aria-labelledby="en-pasos-t">
+        <h2 id="en-pasos-t">Steps</h2>
+        <ol><li><strong>Delete your saves and backups from Drive.</strong> In your Google Drive, delete the <code>ValleySave/</code> folder (saves, backups and SMAPI mods). It goes to the Drive trash, which is emptied according to Google's rules. To remove it right away, empty the trash.</li><li><strong>Revoke Google access.</strong> Go to <a class="inline-link" href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a>, choose ValleySave and remove access.</li><li><strong>Delete local data.</strong> Uninstalling the app deletes the preferences and tokens on the device. Local copies of saves and backups are in the app folder and in the game folder; delete them by hand if you want.</li><li><strong>Ad settings (Google Play version, once published).</strong> You can change your choice in Settings, under "Privacy options".</li><li><strong>Ask for help.</strong> If something is unclear, write to <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a>.</li></ol>
+      </section>
+
+      <section class="lsec" id="en-nada" aria-labelledby="en-nada-t">
+        <h2 id="en-nada-t">What there is no need to delete</h2>
+        <p>ValleySave keeps no copies anywhere of its own. That is why there is nothing to delete "in ValleySave".</p><p>GitHub and smapi.io receive some requests from the app (version checks). How they handle that data is in their policy; see the <a class="inline-link" href="privacy.html">privacy policy</a>.</p>
+      </section>
+    </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__in">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
+            <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+            <span class="brand__name">ValleySave</span>
+          </a>
+          <p data-i18n="footTag">Sincroniza tus partidas de Stardew Valley con tu propio Google Drive.</p>
+        </div>
+
+        <ul class="site-footer__links">
+          <li><a href="https://github.com/hirieo/valleysave-app" rel="noopener" data-i18n="navGithub">GitHub</a></li>
+          <li><a href="privacy.html" data-i18n="footPrivacy">Política de privacidad</a></li>
+          <li><a href="terms.html" data-i18n="footTerms">Términos</a></li>
+          <li><a href="data-deletion.html" data-i18n="footDelete">Borrado de datos</a></li>
+          <li><a href="mailto:soporte@hirieo.com" data-i18n="footContact">Contacto</a></li>
+          <li><a href="https://ko-fi.com/hirieo" rel="noopener">Ko-fi</a></li>
+        </ul>
+
+        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+          <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+          <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <p class="site-footer__small" data-i18n="footIndep">ValleySave es un proyecto independiente, sin relación con ConcernedApe ni con Stardew Valley. Stardew Valley es marca de su titular.</p>
+        <p class="site-footer__small">© <span id="year">2026</span> hirieo · <span data-i18n="footLicense">Licencia de la app: Polyform Noncommercial 1.0.0</span></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Selector de estación: puntos -->
+  <div class="season-picker" id="season-picker" role="radiogroup" aria-label="Fondo estacional">
+    <span class="season-label" id="season-label" aria-live="polite"></span>
+  </div>
+
+  <script src="js/valley.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/season.js"></script>
+  <script src="js/legal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
