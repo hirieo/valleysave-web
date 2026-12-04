@@ -1,4 +1,4 @@
-/* Arranque: canvas, idioma, estación, menú móvil. */
+/* Arranque: canvas, idioma, estación, desplegables, demo, entradas y menú móvil. */
 (function () {
   'use strict';
 
@@ -6,15 +6,11 @@
   if (canvas && window.Valley) window.Valley.mount(canvas);
 
   window.I18n.init();
+  if (window.LangSel) window.LangSel.init();
   window.Season.init();
-
-  // Selector de idioma
-  var langBtns = document.querySelectorAll('[data-lang-btn]');
-  for (var i = 0; i < langBtns.length; i++) {
-    langBtns[i].addEventListener('click', function (e) {
-      window.I18n.setLang(e.currentTarget.getAttribute('data-lang-btn'));
-    });
-  }
+  if (window.Disc) window.Disc.init();
+  if (window.Scheme) window.Scheme.init();
+  if (window.Demo) window.Demo.init();
 
   // Año del pie (2026 de base en el HTML)
   var year = document.getElementById('year');
@@ -23,16 +19,8 @@
   var reduce = false;
   try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* sin matchMedia */ }
 
-  // Velo de lectura: al bajar de la portada pasa del velo de Welcome al de Ajustes (0 / .28 / .62 en la app)
-  var hero = document.getElementById('inicio');
-  if (hero && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      var e = entries[entries.length - 1];
-      document.body.classList.toggle('is-read', e.intersectionRatio < 0.5);
-    }, { threshold: [0, 0.25, 0.5, 0.75, 1] }).observe(hero);
-  }
-
-  // Entrada al hacer scroll (como StaggerItem: 300 ms, 60 ms por índice), una sola vez
+  // Entrada al hacer scroll (como StaggerItem: 300 ms, 60 ms por índice), una sola vez.
+  // threshold 0: un panel alto aparece en cuanto asoma su borde, sin dejar un hueco bajo el título.
   var items = document.querySelectorAll('.reveal');
   var showAll = function () {
     for (var j = 0; j < items.length; j++) items[j].classList.add('is-in');
@@ -42,7 +30,7 @@
   } else {
     var groups = document.querySelectorAll('[data-stagger]');
     for (var g = 0; g < groups.length; g++) {
-      var kids = groups[g].children;
+      var kids = groups[g].querySelectorAll('.reveal');
       for (var k = 0; k < kids.length; k++) kids[k].style.setProperty('--rd', (k * 60) + 'ms');
     }
     var io = new IntersectionObserver(function (entries) {
@@ -52,7 +40,7 @@
           io.unobserve(entries[n].target);
         }
       }
-    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
     for (var m = 0; m < items.length; m++) io.observe(items[m]);
   }
 

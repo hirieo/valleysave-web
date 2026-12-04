@@ -21,11 +21,13 @@
 
   <link rel="preload" href="assets/fonts/bodoni-moda-700-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fira-code-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/fonts.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/fonts.css?v=20261204">
+  <link rel="stylesheet" href="css/styles.css?v=20261204">
   <script>document.documentElement.className += ' js';</script>
 </head>
 <body data-title-es="Términos de uso · ValleySave" data-title-en="Terms of use · ValleySave">
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
   <!-- Fondo: valle estacional pintado en canvas + velo -->
   <canvas id="valley" class="valley" aria-hidden="true"></canvas>
   <div class="scrim scrim--legal" aria-hidden="true"></div>
@@ -33,7 +35,7 @@
   <div class="page">
     <header class="site-header">
       <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
-        <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+        <img src="assets/icons/icon-192.png" width="40" height="40" alt="">
         <span class="brand__name">ValleySave</span>
       </a>
 
@@ -51,13 +53,11 @@
         </ul>
       </nav>
 
-      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
-        <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
-        <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
+      <div class="langsel" data-langsel></div>
     </header>
 
-    <main class="legal">
+    <main class="legal" id="contenido" tabindex="-1">
+      <p class="legal__notice" id="legal-notice" data-i18n="legalOnly" hidden>Esta página solo está disponible en español e inglés.</p>
       <p class="legal__skip"><a class="inline-link" href="#en" lang="en">English version</a></p>
     <article class="legal__doc" id="es" lang="es">
       <h1>Términos de uso</h1>
@@ -84,12 +84,12 @@
 
       <section class="lsec" id="es-uso" aria-labelledby="es-uso-t">
         <h2 id="es-uso-t">1. Uso de la app</h2>
-        <p>ValleySave es una app gratuita que sincroniza partidas de Stardew Valley entre tus dispositivos usando tu propio Google Drive. La ofrece <strong>hirieo</strong>, desarrollador independiente.</p>
+        <p>ValleySave es una app gratuita que sincroniza partidas de Stardew Valley entre tus dispositivos usando tu propio Google Drive™. La ofrece <strong>hirieo</strong>, desarrollador independiente.</p>
       </section>
 
       <section class="lsec" id="es-requisitos" aria-labelledby="es-requisitos-t">
         <h2 id="es-requisitos-t">2. Requisitos y compatibilidad</h2>
-        <p>Necesitas una cuenta de Google y tu propia copia de Stardew Valley.</p><ul><li><strong>Windows:</strong> disponible (instalador .exe y .zip portátil).</li><li><strong>Linux:</strong> disponible (.deb y .tar.gz).</li><li><strong>Android:</strong> disponible como APK, desde Android 7.</li><li><strong>macOS:</strong> beta (.zip). Se compila, pero no se ha probado a fondo.</li><li><strong>Google Play:</strong> próximamente.</li><li><strong>iOS:</strong> en desarrollo.</li></ul><p>La pantalla de inicio de sesión de Google aún está en verificación. Mientras tanto solo pueden conectar las cuentas de Google añadidas a una lista. Para pedir acceso, escribe a <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> con la cuenta que vas a usar.</p><p>El cambio de anfitrión en cooperativo funciona solo en Windows y en Android con root o Shizuku, y está marcado como experimental.</p>
+        <p>Necesitas una cuenta de Google y tu propia copia de Stardew Valley.</p><ul><li><strong>Windows:</strong> disponible (instalador .exe y .zip portátil).</li><li><strong>Linux:</strong> disponible (.deb y .tar.gz).</li><li><strong>Android:</strong> disponible como APK, desde Android 7.</li><li><strong>macOS:</strong> beta (.zip). Se compila, pero no se ha probado a fondo.</li><li><strong>Google Play:</strong> próximamente.</li><li><strong>iOS:</strong> en desarrollo.</li></ul><p>La pantalla de inicio de sesión de Google aún está en verificación. Mientras tanto solo pueden conectar las cuentas de Google añadidas a una lista. Para pedir acceso, escribe a <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> con la cuenta que vas a usar.</p><p>El cambio de anfitrión en cooperativo está marcado como experimental. En Android necesita root o Shizuku.</p>
       </section>
 
       <section class="lsec" id="es-usuario" aria-labelledby="es-usuario-t">
@@ -174,12 +174,12 @@
 
       <section class="lsec" id="en-uso" aria-labelledby="en-uso-t">
         <h2 id="en-uso-t">1. Use of the app</h2>
-        <p>ValleySave is a free app that syncs Stardew Valley saves between your devices using your own Google Drive. It is offered by <strong>hirieo</strong>, an independent developer.</p>
+        <p>ValleySave is a free app that syncs Stardew Valley saves between your devices using your own Google Drive™. It is offered by <strong>hirieo</strong>, an independent developer.</p>
       </section>
 
       <section class="lsec" id="en-requisitos" aria-labelledby="en-requisitos-t">
         <h2 id="en-requisitos-t">2. Requirements and compatibility</h2>
-        <p>You need a Google account and your own copy of Stardew Valley.</p><ul><li><strong>Windows:</strong> available (.exe installer and portable .zip).</li><li><strong>Linux:</strong> available (.deb and .tar.gz).</li><li><strong>Android:</strong> available as an APK, from Android 7.</li><li><strong>macOS:</strong> beta (.zip). It builds, but it has not been tested thoroughly.</li><li><strong>Google Play:</strong> coming soon.</li><li><strong>iOS:</strong> in development.</li></ul><p>Google's sign-in screen for the app is still under verification. Meanwhile, only Google accounts added to a list can connect. To request access, write to <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> with the account you will use.</p><p>Host swapping in co-op works only on Windows and on Android with root or Shizuku, and is marked as experimental.</p>
+        <p>You need a Google account and your own copy of Stardew Valley.</p><ul><li><strong>Windows:</strong> available (.exe installer and portable .zip).</li><li><strong>Linux:</strong> available (.deb and .tar.gz).</li><li><strong>Android:</strong> available as an APK, from Android 7.</li><li><strong>macOS:</strong> beta (.zip). It builds, but it has not been tested thoroughly.</li><li><strong>Google Play:</strong> coming soon.</li><li><strong>iOS:</strong> in development.</li></ul><p>Google's sign-in screen for the app is still under verification. Meanwhile, only Google accounts added to a list can connect. To request access, write to <a class="inline-link" href="mailto:soporte@hirieo.com">soporte@hirieo.com</a> with the account you will use.</p><p>Host swapping in co-op is marked as experimental. On Android it needs root or Shizuku.</p>
       </section>
 
       <section class="lsec" id="en-usuario" aria-labelledby="en-usuario-t">
@@ -243,10 +243,11 @@
       <div class="site-footer__in">
         <div class="site-footer__brand">
           <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
-            <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+            <img src="assets/icons/icon-192.png" width="40" height="40" alt="">
             <span class="brand__name">ValleySave</span>
           </a>
           <p data-i18n="footTag">Sincroniza tus partidas de Stardew Valley con tu propio Google Drive.</p>
+          <p class="site-footer__small" data-i18n="footTm">Google Drive es una marca de Google LLC.</p>
         </div>
 
         <ul class="site-footer__links">
@@ -258,10 +259,7 @@
           <li><a href="https://ko-fi.com/hirieo" rel="noopener">Ko-fi</a></li>
         </ul>
 
-        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
-          <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
-          <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-        </div>
+        <div class="langsel langsel--up" data-langsel></div>
 
         <p class="site-footer__small" data-i18n="footIndep">ValleySave es un proyecto independiente, sin relación con ConcernedApe ni con Stardew Valley. Stardew Valley es marca de su titular.</p>
         <p class="site-footer__small">© <span id="year">2026</span> hirieo · <span data-i18n="footLicense">Licencia de la app: Polyform Noncommercial 1.0.0</span></p>
@@ -269,15 +267,11 @@
     </footer>
   </div>
 
-  <!-- Selector de estación: puntos -->
-  <div class="season-picker" id="season-picker" role="radiogroup" aria-label="Fondo estacional">
-    <span class="season-label" id="season-label" aria-live="polite"></span>
-  </div>
-
-  <script src="js/valley.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/season.js"></script>
-  <script src="js/legal.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/valley.js?v=20261204"></script>
+  <script src="js/i18n.js?v=20261204"></script>
+  <script src="js/langsel.js?v=20261204"></script>
+  <script src="js/season.js?v=20261204"></script>
+  <script src="js/legal.js?v=20261204"></script>
+  <script src="js/main.js?v=20261204"></script>
 </body>
 </html>

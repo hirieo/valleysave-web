@@ -21,11 +21,13 @@
 
   <link rel="preload" href="assets/fonts/bodoni-moda-700-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fira-code-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/fonts.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/fonts.css?v=20261204">
+  <link rel="stylesheet" href="css/styles.css?v=20261204">
   <script>document.documentElement.className += ' js';</script>
 </head>
 <body data-title-es="Borrado de datos · ValleySave" data-title-en="Data deletion · ValleySave">
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
   <!-- Fondo: valle estacional pintado en canvas + velo -->
   <canvas id="valley" class="valley" aria-hidden="true"></canvas>
   <div class="scrim scrim--legal" aria-hidden="true"></div>
@@ -33,7 +35,7 @@
   <div class="page">
     <header class="site-header">
       <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
-        <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+        <img src="assets/icons/icon-192.png" width="40" height="40" alt="">
         <span class="brand__name">ValleySave</span>
       </a>
 
@@ -51,18 +53,16 @@
         </ul>
       </nav>
 
-      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
-        <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
-        <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
+      <div class="langsel" data-langsel></div>
     </header>
 
-    <main class="legal">
+    <main class="legal" id="contenido" tabindex="-1">
+      <p class="legal__notice" id="legal-notice" data-i18n="legalOnly" hidden>Esta página solo está disponible en español e inglés.</p>
       <p class="legal__skip"><a class="inline-link" href="#en" lang="en">English version</a></p>
     <article class="legal__doc" id="es" lang="es">
       <h1>Borrado de datos</h1>
       <p class="legal__date">Última actualización: 2 de diciembre de 2026</p>
-      <p class="legal__intro">ValleySave no tiene servidores ni cuentas propias, así que no hay datos tuyos que borrar en su lado. Todo está en tu Google Drive y en tu dispositivo. Estos son los pasos para quitarlo.</p>
+      <p class="legal__intro">ValleySave no tiene servidores ni cuentas propias, así que no hay datos tuyos que borrar en su lado. Todo está en tu Google Drive™ y en tu dispositivo. Estos son los pasos para quitarlo.</p>
 
       <section class="lsec" id="es-pasos" aria-labelledby="es-pasos-t">
         <h2 id="es-pasos-t">Pasos</h2>
@@ -79,7 +79,7 @@
       <p class="legal__skip"><a class="inline-link" href="#es" lang="es">Versión en español</a></p>
       <h1>Data deletion</h1>
       <p class="legal__date">Last updated: December 2, 2026</p>
-      <p class="legal__intro">ValleySave has no servers or accounts of its own, so there is no data of yours to delete on its side. Everything is in your Google Drive and on your device. These are the steps to remove it.</p>
+      <p class="legal__intro">ValleySave has no servers or accounts of its own, so there is no data of yours to delete on its side. Everything is in your Google Drive™ and on your device. These are the steps to remove it.</p>
 
       <section class="lsec" id="en-pasos" aria-labelledby="en-pasos-t">
         <h2 id="en-pasos-t">Steps</h2>
@@ -97,10 +97,11 @@
       <div class="site-footer__in">
         <div class="site-footer__brand">
           <a class="brand" href="index.html" data-i18n-aria="home" aria-label="ValleySave, inicio">
-            <img src="assets/icons/icon-192.png" width="36" height="36" alt="">
+            <img src="assets/icons/icon-192.png" width="40" height="40" alt="">
             <span class="brand__name">ValleySave</span>
           </a>
           <p data-i18n="footTag">Sincroniza tus partidas de Stardew Valley con tu propio Google Drive.</p>
+          <p class="site-footer__small" data-i18n="footTm">Google Drive es una marca de Google LLC.</p>
         </div>
 
         <ul class="site-footer__links">
@@ -112,10 +113,7 @@
           <li><a href="https://ko-fi.com/hirieo" rel="noopener">Ko-fi</a></li>
         </ul>
 
-        <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
-          <button class="icon-btn lang__btn" type="button" data-lang-btn="es" aria-pressed="true">ES</button>
-          <button class="icon-btn lang__btn" type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-        </div>
+        <div class="langsel langsel--up" data-langsel></div>
 
         <p class="site-footer__small" data-i18n="footIndep">ValleySave es un proyecto independiente, sin relación con ConcernedApe ni con Stardew Valley. Stardew Valley es marca de su titular.</p>
         <p class="site-footer__small">© <span id="year">2026</span> hirieo · <span data-i18n="footLicense">Licencia de la app: Polyform Noncommercial 1.0.0</span></p>
@@ -123,15 +121,11 @@
     </footer>
   </div>
 
-  <!-- Selector de estación: puntos -->
-  <div class="season-picker" id="season-picker" role="radiogroup" aria-label="Fondo estacional">
-    <span class="season-label" id="season-label" aria-live="polite"></span>
-  </div>
-
-  <script src="js/valley.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/season.js"></script>
-  <script src="js/legal.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/valley.js?v=20261204"></script>
+  <script src="js/i18n.js?v=20261204"></script>
+  <script src="js/langsel.js?v=20261204"></script>
+  <script src="js/season.js?v=20261204"></script>
+  <script src="js/legal.js?v=20261204"></script>
+  <script src="js/main.js?v=20261204"></script>
 </body>
 </html>
