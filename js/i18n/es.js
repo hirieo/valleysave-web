@@ -326,5 +326,10 @@ window.I18N_PACK("es", {
   anBridgeD: "Solo en Android 11 y 12. Copias la partida con tu app de Archivos; no es automático.",
   q12: "¿Por qué en Android necesita Shizuku?",
   a12: "Android protege la carpeta del juego y no deja que otras apps la lean. Shizuku le da ese acceso a ValleySave sin rootear el móvil. Si tu móvil está rooteado, puedes usar root; en Android 11 y 12 también puedes copiar las partidas a mano. ",
-  a12L: "Ver cómo configurarlo"
+  a12L: "Ver cómo configurarlo",
+  hsTitle: "Por qué existe ValleySave",
+  hsP1: "Tardaba una hora en llegar al trabajo y quería aprovecharla jugando a Stardew Valley en el móvil. Para seguir la partida del PC tenía que copiarla a mano: subirla a OneDrive, bajarla al móvil y ponerla en su carpeta. Muchas veces se me olvidaba o no tenía tiempo. Busqué una app que lo hiciera bien, que pasara la partida de una plataforma a otra y me dejara seguir donde lo había dejado, sin empezar de cero, y no la encontré. Así nació ValleySave.",
+  hsP2: "Primero la hice para mí. Luego llegó el cooperativo: jugaba con mi pareja en la misma granja y ella quería seguir avanzando cuando yo no estaba, con su propio personaje. Stardew Valley solo deja continuar la partida al anfitrión, así que no bastaba con pasarle mi partida: había que convertirla a ella en anfitriona. De ahí salieron compartir granjas y el cambio de anfitrión. Lo siguiente será un servidor dedicado para Stardew Valley.",
+  hsP3: "Soy Licendey, Hirieo en internet. Llevo más de 10 años en IT, en desarrollo y en infraestructura, y eso me ayuda a entender qué necesita quien usa una herramienta y cómo construirla. Me encantan los juegos de gestión con personajes que crecen y con cariño detrás, como Stardew Valley, y compartirlos con otra gente.",
+  hsP4: "ValleySave es un proyecto personal y lo hago de forma honesta: tus partidas van a tu propio Drive, el código está en GitHub y todo lo que hace la app está explicado en esta web. Lo hago para que más gente pueda disfrutar de Stardew Valley entero, en el dispositivo que tenga a mano."
 });

@@ -326,5 +326,10 @@ window.I18N_PACK("fr", {
   anBridgeD: "Uniquement sous Android 11 et 12. Vous copiez la sauvegarde avec votre application Fichiers ; ce n’est pas automatique.",
   q12: "Pourquoi Shizuku est-il nécessaire sous Android ?",
   a12: "Android protège le dossier du jeu et ne laisse pas les autres applications le lire. Shizuku donne cet accès à ValleySave sans rooter le téléphone. Si votre téléphone est rooté, vous pouvez utiliser root ; sous Android 11 et 12, vous pouvez aussi copier les sauvegardes à la main. ",
-  a12L: "Voir comment le configurer"
+  a12L: "Voir comment le configurer",
+  hsTitle: "Pourquoi ValleySave existe",
+  hsP1: "Je mettais une heure pour aller au travail et je voulais en profiter pour jouer à Stardew Valley sur mon téléphone. Pour reprendre la partie du PC, je devais la copier à la main : l’envoyer sur OneDrive, la télécharger sur le téléphone et la placer dans le bon dossier. Souvent, j’oubliais ou je n’avais pas le temps. J’ai cherché une application qui le fasse bien, qui fasse passer la sauvegarde d’une plateforme à l’autre et me laisse reprendre là où je m’étais arrêté, sans repartir de zéro, et je n’en ai pas trouvé. C’est ainsi qu’est né ValleySave.",
+  hsP2: "Au début, je l’ai fait pour moi. Puis est venu le coopératif : je jouais sur la même ferme avec ma compagne, et elle voulait continuer quand je n’étais pas là, avec son propre personnage. Stardew Valley ne laisse que l’hôte reprendre la partie, donc lui passer ma sauvegarde ne suffisait pas : il fallait qu’elle devienne l’hôte. C’est de là que sont venus le partage de fermes et le changement d’hôte. La suite sera un serveur dédié pour Stardew Valley.",
+  hsP3: "Je suis Licendey, Hirieo sur Internet. Je travaille dans l’informatique depuis plus de 10 ans, en développement et en infrastructure, et cela m’aide à comprendre ce dont on a besoin dans un outil et comment le construire. J’adore les jeux de gestion avec des personnages qui évoluent et de l’affection derrière, comme Stardew Valley, et les partager avec d’autres.",
+  hsP4: "ValleySave est un projet personnel et je le fais honnêtement : tes sauvegardes vont dans ton propre Drive, le code est sur GitHub et tout ce que fait l’application est expliqué sur ce site. Je le fais pour que plus de monde puisse profiter de tout Stardew Valley, sur l’appareil qu’il a sous la main."
 });

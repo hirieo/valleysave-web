@@ -326,5 +326,10 @@ window.I18N_PACK("it", {
   anBridgeD: "Solo su Android 11 e 12. Copi il salvataggio con la tua app File; non è automatico.",
   q12: "Perché su Android serve Shizuku?",
   a12: "Android protegge la cartella del gioco e non lascia che altre app la leggano. Shizuku dà questo accesso a ValleySave senza fare il root del telefono. Se il tuo telefono ha già il root, puoi usare quello; su Android 11 e 12 puoi anche copiare i salvataggi a mano. ",
-  a12L: "Vedi come configurarlo"
+  a12L: "Vedi come configurarlo",
+  hsTitle: "Perché esiste ValleySave",
+  hsP1: "Ci mettevo un’ora per arrivare al lavoro e volevo sfruttarla giocando a Stardew Valley sul telefono. Per continuare la partita del PC dovevo copiarla a mano: caricarla su OneDrive, scaricarla sul telefono e metterla nella sua cartella. Spesso me ne dimenticavo o non avevo tempo. Ho cercato un’app che lo facesse bene, che portasse il salvataggio da una piattaforma all’altra e mi lasciasse riprendere da dove avevo lasciato, senza ricominciare da zero, e non l’ho trovata. Così è nato ValleySave.",
+  hsP2: "All’inizio l’ho fatta per me. Poi è arrivata la cooperativa: giocavo nella stessa fattoria con la mia compagna, e lei voleva andare avanti quando io non c’ero, con il suo personaggio. Stardew Valley permette di continuare la partita solo all’ospitante, quindi non bastava passarle il mio salvataggio: doveva diventare lei l’ospitante. Da qui sono nati la condivisione delle fattorie e il cambio di ospitante. Il prossimo passo sarà un server dedicato per Stardew Valley.",
+  hsP3: "Sono Licendey, Hirieo su internet. Lavoro nell’IT da più di 10 anni, nello sviluppo e nell’infrastruttura, e questo mi aiuta a capire di cosa ha bisogno chi usa uno strumento e come costruirlo. Adoro i gestionali con personaggi che crescono e con cura dietro, come Stardew Valley, e condividerli con altre persone.",
+  hsP4: "ValleySave è un progetto personale e lo faccio in modo onesto: i tuoi salvataggi vanno nel tuo Drive, il codice è su GitHub e tutto ciò che fa l’app è spiegato su questo sito. Lo faccio perché più persone possano godersi Stardew Valley per intero, sul dispositivo che hanno a portata di mano."
 });

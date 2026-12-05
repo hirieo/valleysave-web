@@ -326,5 +326,10 @@ window.I18N_PACK("de", {
   anBridgeD: "Nur unter Android 11 und 12. Sie kopieren den Spielstand mit Ihrer Dateien-App; es läuft nicht automatisch.",
   q12: "Warum braucht ValleySave unter Android Shizuku?",
   a12: "Android schützt den Spielordner und lässt andere Apps ihn nicht lesen. Shizuku gibt ValleySave diesen Zugriff, ohne das Telefon zu rooten. Ist Ihr Telefon gerootet, können Sie Root verwenden; unter Android 11 und 12 können Sie die Spielstände auch von Hand kopieren. ",
-  a12L: "So richten Sie es ein"
+  a12L: "So richten Sie es ein",
+  hsTitle: "Warum es ValleySave gibt",
+  hsP1: "Mein Weg zur Arbeit dauerte eine Stunde, und ich wollte sie nutzen, um Stardew Valley auf dem Handy zu spielen. Um mit dem Spielstand vom PC weiterzumachen, musste ich ihn von Hand kopieren: auf OneDrive hochladen, aufs Handy herunterladen und in den richtigen Ordner legen. Oft habe ich es vergessen oder hatte keine Zeit. Ich suchte eine App, die das richtig macht, den Spielstand von einer Plattform auf die andere bringt und mich dort weiterspielen lässt, wo ich aufgehört hatte, ohne von vorn anzufangen, und fand keine. So entstand ValleySave.",
+  hsP2: "Zuerst habe ich es für mich gebaut. Dann kam der Koop: Ich spielte mit meiner Partnerin auf derselben Farm, und sie wollte weiterspielen, wenn ich nicht da war, mit ihrer eigenen Figur. Stardew Valley lässt nur den Gastgeber den Spielstand fortsetzen, also reichte es nicht, ihr meinen Spielstand zu geben: Sie musste Gastgeberin werden. Daraus entstanden das Teilen von Farmen und der Gastgeberwechsel. Als Nächstes kommt ein dedizierter Server für Stardew Valley.",
+  hsP3: "Ich bin Licendey, im Netz Hirieo. Ich arbeite seit mehr als 10 Jahren in der IT, in Entwicklung und Infrastruktur, und das hilft mir zu verstehen, was jemand von einem Werkzeug braucht und wie man es baut. Ich liebe Aufbau- und Managementspiele mit Figuren, die wachsen, und mit Liebe dahinter, wie Stardew Valley, und teile sie gern mit anderen.",
+  hsP4: "ValleySave ist ein persönliches Projekt, und ich mache es ehrlich: Deine Spielstände liegen in deinem eigenen Drive, der Code ist auf GitHub, und alles, was die App tut, steht auf dieser Website. Ich mache es, damit mehr Menschen Stardew Valley ganz genießen können, auf dem Gerät, das sie gerade zur Hand haben."
 });

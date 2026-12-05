@@ -326,5 +326,10 @@ window.I18N_PACK("eu", {
   anBridgeD: "Android 11n eta 12n soilik. Partida zure Fitxategiak aplikazioarekin kopiatzen duzu; ez da automatikoa.",
   q12: "Zergatik behar du Androiden Shizuku?",
   a12: "Androidek jokoaren karpeta babesten du eta ez die uzten beste aplikazioei hura irakurtzen. Shizukuk sarbide hori ematen dio ValleySave-ri telefonoari root egin gabe. Zure telefonoak root egina badago, root erabil dezakezu; Android 11n eta 12n partidak eskuz ere kopia ditzakezu. ",
-  a12L: "Ikusi nola konfiguratu"
+  a12L: "Ikusi nola konfiguratu",
+  hsTitle: "Zergatik dago ValleySave",
+  hsP1: "Ordubete behar nuen lanera iristeko, eta denbora hori Stardew Valley mugikorrean jolasteko aprobetxatu nahi nuen. PCko partidarekin jarraitzeko eskuz kopiatu behar nuen: OneDrive-ra igo, mugikorrera jaitsi eta bere karpetan jarri. Askotan ahaztu egiten zitzaidan edo ez nuen denborarik. Hori ondo egingo zuen aplikazio bat bilatu nuen, partida plataforma batetik bestera eraman eta utzitako lekutik jarraitzen utziko zidana, hasieratik hasi gabe, eta ez nuen aurkitu. Horrela jaio zen ValleySave.",
+  hsP2: "Lehenik niretzat egin nuen. Gero lankidetza iritsi zen: nire bikotekidearekin baserri berean jolasten nuen, eta hark aurrera jarraitu nahi zuen ni ez nengoenean, bere pertsonaiarekin. Stardew Valley-k ostalariari bakarrik uzten dio partidarekin jarraitzen; beraz, ez zen nahikoa nire partida pasatzea: bera ostalari bihurtu behar zen. Hortik sortu ziren baserriak partekatzea eta ostalari-aldaketa. Hurrengoa Stardew Valley-rako zerbitzari dedikatu bat izango da.",
+  hsP3: "Licendey naiz, Hirieo interneten. 10 urte baino gehiago daramatzat IT arloan, garapenean eta azpiegituran, eta horrek laguntzen dit ulertzen tresna bat erabiltzen duenak zer behar duen eta nola eraiki. Asko gustatzen zaizkit hazten diren pertsonaiak eta atzean maitasuna duten kudeaketa-jokoak, Stardew Valley bezala, eta beste jende batekin partekatzea.",
+  hsP4: "ValleySave proiektu pertsonala da eta zintzotasunez egiten dut: zure partidak zure Drive-ra doaz, kodea GitHub-en dago eta aplikazioak egiten duen guztia web honetan azalduta dago. Jende gehiagok Stardew Valley osorik goza dezan egiten dut, eskura duen gailuan."
 });

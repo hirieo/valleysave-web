@@ -948,6 +948,14 @@ body:has(.langsel.is-open) .sp, body:has(.site-nav.is-open) .sp { visibility: hi
 
 .ver p:last-child { margin: 0; font-size: 13.5px; line-height: 1.55; color: rgba(255, 255, 255, .92); }
 
+/* ---------- Por qué existe ValleySave ---------- */
+
+.hs { margin-top: 24px; padding: 24px 26px; }
+.hs p { margin: 0; font-size: 15px; line-height: 1.75; color: rgba(255, 255, 255, .92); }
+.hs p + p { margin-top: 14px; }
+.hs .hs__sign { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-top: 20px; }
+.hs__name { margin-right: 4px; font-family: var(--font-title); font-style: italic; font-weight: 700; font-size: 20px; color: var(--gold); }
+
 /* ---------- Preguntas frecuentes ---------- */
 
 .faq { max-width: none; margin-top: 24px; display: flex; flex-direction: column; gap: 9px; }

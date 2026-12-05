@@ -326,5 +326,10 @@ window.I18N_PACK("en", {
   anBridgeD: "Only on Android 11 and 12. You copy the save with your Files app; it is not automatic.",
   q12: "Why does Android need Shizuku?",
   a12: "Android protects the game folder and does not let other apps read it. Shizuku gives ValleySave that access without rooting the phone. If your phone is rooted, you can use root; on Android 11 and 12 you can also copy saves by hand. ",
-  a12L: "See how to set it up"
+  a12L: "See how to set it up",
+  hsTitle: "Why ValleySave exists",
+  hsP1: "My commute took an hour and I wanted to spend it playing Stardew Valley on my phone. To keep going with my PC save I had to copy it by hand: upload it to OneDrive, download it to the phone and put it in the right folder. Many times I forgot or had no time. I looked for an app that did it properly, moving the save from one platform to another so I could carry on where I left off without starting over, and I couldn’t find one. That’s how ValleySave was born.",
+  hsP2: "At first I made it for myself. Then came co-op: I played on the same farm with my partner, and she wanted to keep going when I wasn’t around, with her own character. Stardew Valley only lets the host continue the save, so sending her my save wasn’t enough: she had to become the host. That’s where sharing farms and host swap came from. Next up is a dedicated server for Stardew Valley.",
+  hsP3: "I’m Licendey, Hirieo online. I’ve spent more than 10 years in IT, in development and infrastructure, and that helps me understand what people need from a tool and how to build it. I love management games with characters who grow and real care behind them, like Stardew Valley, and sharing them with others.",
+  hsP4: "ValleySave is a personal project and I build it honestly: your saves go to your own Drive, the code is on GitHub and everything the app does is explained on this site. I make it so more people can enjoy all of Stardew Valley, on whatever device they have at hand."
 });
