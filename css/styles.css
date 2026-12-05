@@ -348,9 +348,8 @@ button { font: inherit; color: inherit; }
   gap: 8px;
   padding: 12px 14px;
   border-radius: 20px;
-  background: rgba(10, 14, 28, .62);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  /* Opaco y sin desenfoque: un backdrop-filter sobre el valle animado se recalcula en cada fotograma */
+  background: rgba(10, 14, 28, .88);
   box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
   opacity: 0;
   transform: scale(.95);
@@ -368,7 +367,9 @@ button { font: inherit; color: inherit; }
   transition: opacity 200ms var(--ease), transform 200ms var(--ease), visibility 0s;
 }
 
-.sp__head { display: flex; align-items: baseline; gap: 8px; font-size: 13px; font-weight: 500; line-height: 1.4; color: #F4EEDD; }
+/* El nombre va debajo de los botones y no cuenta para el ancho del panel: si cambia de largo al pasar
+   el ratón, los botones no se mueven (antes se desplazaban y el panel parpadeaba). */
+.sp__head { order: 1; display: flex; flex-wrap: wrap; width: 0; min-width: 100%; align-items: baseline; gap: 8px; font-size: 13px; font-weight: 500; line-height: 1.4; color: #F4EEDD; }
 .sp__head b { font-family: var(--font-title); font-style: italic; font-weight: 700; font-size: 17px; color: #E8C766; }
 .sp__name { color: #CFD6E6; }
 .sp__row { display: flex; gap: 8px; }
@@ -1497,6 +1498,11 @@ html[lang="en"] .limited__tr { display: none; }
   border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
   border-radius: 14px;
   background: rgba(0, 0, 0, .5);
+}
+
+/* Móvil: recorte de la captura centrado en la tarjeta de la partida (la ancha no se lee) */
+@media (max-width: 699.98px) {
+  .shot img { aspect-ratio: 580 / 700; }
 }
 
 .shot figcaption {

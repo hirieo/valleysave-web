@@ -19,7 +19,7 @@
   var TAU = Math.PI * 2;
   var reduce = false;
   try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* sin matchMedia */ }
-  var root, main, badge, panel, nameEl, row, headB, mainCv, opts = [], canv = [], panelOpen = false;
+  var root, main, badge, panel, nameEl, row, headB, mainCv, opts = [], canv = [], panelOpen = false, openY = 0;
 
   function isSouth() {
     var tz = '';
@@ -237,6 +237,7 @@
 
   function setPanel(o) {
     panelOpen = o;
+    openY = window.scrollY;
     root.classList.toggle('open', o);
     main.setAttribute('aria-expanded', o ? 'true' : 'false');
     if (reduce) draw(0);
@@ -326,7 +327,9 @@
 
     main.addEventListener('click', function () { setPanel(!panelOpen); });
 
-    // Se cierra con Escape, al pulsar fuera y al bajar de 80 px (el botón flotante lo vuelve a abrir)
+    // Se cierra con Escape, al pulsar fuera y al desplazarse de verdad (el botón flotante lo vuelve a abrir).
+    // No se mira el foco: Safari en iPhone no enfoca un botón al tocarlo, y la barra del navegador ya mueve
+    // el scroll unos píxeles; con eso el panel se cerraba antes de poder elegir.
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && panelOpen) { setPanel(false); main.focus(); }
     });
@@ -334,7 +337,7 @@
       if (panelOpen && !root.contains(e.target) && window.scrollY > 80) setPanel(false);
     });
     window.addEventListener('scroll', function () {
-      if (window.scrollY > 80 && panelOpen && !root.contains(document.activeElement)) setPanel(false);
+      if (panelOpen && window.scrollY > 80 && Math.abs(window.scrollY - openY) > 150) setPanel(false);
     }, { passive: true });
   }
 

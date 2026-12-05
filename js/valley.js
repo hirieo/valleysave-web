@@ -5,6 +5,9 @@
   var PI = Math.PI;
   var TAU = PI * 2;
   var STEP = 1 / 60; // las partículas de la app avanzan por fotograma a 60 fps
+  // Se pinta a 30 fps como máximo: las partículas son lentas y así el móvil no se calienta ni deja de responder.
+  // La velocidad no cambia: la física sigue avanzando a pasos de STEP.
+  var FRAME_MS = 1000 / 30 - 2;
 
   /* Datos por estación (season_state.dart) */
   var SEASONS = {
@@ -82,28 +85,30 @@
 
   function createParticles(s, w, h) {
     var out = [], i, p;
+    var k = w < 700 ? 0.6 : 1; // pantallas estrechas: menos partículas
+    function n(c) { return Math.round(c * k); }
     if (s === 'spring') {
       var pc = ['#FFB7C5', '#F898B8', '#E878A8', '#E888AA', '#E8B0D8', '#D8A0E0', '#C878C0'];
-      for (i = 0; i < 90; i++) {
+      for (i = 0; i < n(90); i++) {
         out.push({ kind: 'petal', x: rand(0, w), y: rand(-h, h), vx: rand(-0.4, 0.4), vy: rand(0.15, 0.5),
           size: rand(7, 15), rotSpeed: rand(-0.022, 0.022), opacity: rand(0.55, 0.85), drift: rand(1.5, 3.5),
           phase: rand(0, TAU), angle: 0, color: pick(pc) });
       }
     } else if (s === 'summer') {
       var fc = ['#FFE87A', '#A8FF78', '#78FFD6', '#E8D848'];
-      for (i = 0; i < 55; i++) {
+      for (i = 0; i < n(55); i++) {
         out.push({ kind: 'firefly', x: rand(0, w), y: rand(0.45 * h, 0.95 * h), vx: rand(-0.2, 0.2), vy: rand(-0.08, -0.02),
           size: rand(3, 6), opacity: rand(0.7, 1), phase: rand(0, TAU), pulseSpeed: rand(1.5, 3.5),
           drift: rand(0.5, 1.2), driftPhase: rand(0, TAU), trail: [], color: pick(fc) });
       }
-      for (i = 0; i < 70; i++) {
+      for (i = 0; i < n(70); i++) {
         out.push({ kind: 'pollen', x: rand(0, w), y: rand(0, h), vx: rand(-0.15, 0.15), vy: rand(-0.4, -0.1),
           size: rand(1.2, 2.8), opacity: rand(0.3, 0.7), phase: rand(0, TAU),
           color: Math.random() < 0.5 ? '#F8F0B0' : '#D8F0A0' });
       }
     } else if (s === 'fall') {
       var lc = ['#C8602A', '#E8783A', '#D4A030', '#8B2520', '#C84818', '#E8B030'];
-      for (i = 0; i < 90; i++) {
+      for (i = 0; i < n(90); i++) {
         var big = Math.random() > 0.65;
         out.push({ kind: 'leaf', x: rand(0, w), y: rand(-h, 0.5 * h),
           vx: big ? rand(-1, 5.5) : rand(-1.5, 2), vy: big ? rand(1.2, 3) : rand(0.3, 1.2),
@@ -113,7 +118,7 @@
           isFlipping: false, flipProgress: 0, color: pick(lc) });
       }
     } else if (s === 'winter') {
-      for (i = 0; i < 110; i++) {
+      for (i = 0; i < n(110); i++) {
         var bigF = Math.random() > 0.65;
         out.push({ kind: 'flake', x: rand(0, w), y: rand(-h, h), vx: rand(-0.3, 0.3),
           vy: bigF ? rand(0.8, 1.8) : rand(0.3, 0.9), size: bigF ? rand(5, 11) : rand(1.5, 4),
@@ -511,6 +516,7 @@
   function frame(ts) {
     if (!running) return;
     raf = requestAnimationFrame(frame);
+    if (ts - last < FRAME_MS) return;
     var dt = (ts - last) / 1000;
     last = ts;
     if (!(dt > 0)) dt = 0;
@@ -542,7 +548,7 @@
   function resize() {
     resizeQueued = false;
     var w = window.innerWidth, h = window.innerHeight;
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     canvas.width = Math.round(w * dpr);
     canvas.height = Math.round(h * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
